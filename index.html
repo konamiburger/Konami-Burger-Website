@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>konami burger</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css?family=Pixelify+Sans" rel="stylesheet">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div id='menu-page'>
+        <div id='menu-wrapper'>
+            <div id='title-container'>
+                <h1 id="header"><span class="lighter">k</span><span class="light">o</span>na<span class="light">m</span><span class="ligter">i</span> <span class="light">b</span><span class="lighter">u</span>rg<span class="light">e</span><span class="lighter">r</span></h1>
+            </div>
+
+            <audio id="hover-sound" src="sounds/menu-hover.mp3" preload="auto"></audio>
+            <audio id="select-sound" src="sounds/menu-select.mp3" preload="auto"></audio>
+            <audio id="disabled-sound" src="sounds/menu-disabled.mp3" preload="auto"></audio>
+
+            <div class='selection-container'>
+                <div id="selection-wrapper">
+                    <h2 class="enabled">About Me</h2>
+                    <h2 class="enabled">Diary</h2>
+                    <h2 class="enabled">Gallery</h2>
+                    <h2 class="disabled">Fun</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="about-page" class="page-container">
+        <div class="back-button">
+            <img class="circle-button" src="pics/circlebutton.png">
+            <h3 class="back-text">back</h3>
+        </div>
+        <div id="about-wrapper">
+            <div id="about-title-container">
+                <pre id="about-header">
+              _                               _ ___
+    __      _| |__   ___     __ _ _ __ ___   (_)__ \
+    \ \ /\ / / '_ \ / _ \   / _` | '_ ` _ \  | | / /
+     \ V  V /| | | | (_) | | (_| | | | | | | | ||_|
+      \_/\_/ |_| |_|\___/   \__,_|_| |_| |_| |_|(_)
+                </pre>
+            </div>
+            <div class="layout-container">
+                <div class="about-container">
+                    <div id="div1">
+                        <div id="prof-pic-container"><img id="prof-pic" src="pics/cropped-port.jpg"></div>
+                        <div id="about-text">
+                            <p>Hello world! I'm Melissa, a computer science student. I like to play video games and watch movies (mostly horror and sci-fi). I moved from Florida to Southern California in 2019. I have two cats named Minmo and Lucy. I love coding and making websites. Thank you for visiting, enjoy your stay!࣭ ⭑⚝🛸๋࣭ ⭑</p>
+                        </div>
+                    </div>
+                    <div id="div2">
+                        <h3 class="table-title">status</h3>
+                        <div id="status-content">
+                            <table class="about-table" id="status-table">
+                                <tr><td class="table-left">mood</td><td>ദ്ദി◝ ⩊ ◜.ᐟ</td></tr>
+                                <tr><td class="table-left">playing</td><td>animal crossing: new horizons</td></tr>
+                                <tr><td class="table-left">listening to</td><td>balloon by tyler the creator</td></tr>
+                            </table>
+                            <div id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content"></div></div>
+                            <script src="https://status.cafe/current-status.js?name=hexgirlfriend" defer></script>
+                        </div>
+                    </div>
+                    <div id="div3">
+                        <h3 class="table-title">favorites</h3>
+                        <table class="about-table">
+                            <tr><td class="table-left">games</td><td>silent hill, persona, mass effect, animal crossing, mario kart, dragon age, ace attorney</td></tr>
+                            <tr><td class="table-left">movies</td><td>alien, ghost world, ex machina, we're all going to the worlds fair, climax, whiplash, drive, the matrix, ratatouille, fight club</td></tr>
+                            <tr><td class="table-left">bands</td><td>alex g, otoboke beaver, akira yamaoka, modest mouse, foxing, perfume, joyce manor, kyary pamyu pamyu, ogre you asshole, asian kung-fu generation</td></tr>
+                        </table>
+                    </div>
+                    <div class="marquee-container">
+                        <div class="marquee-wrapper">
+                            <div class="marquee-content">
+                                <img src="pics/buttons/1aol.gif"><img src="pics/buttons/1facebook2.gif"><img src="pics/buttons/1html2.gif"><img src="pics/buttons/1neo11.gif"><img src="pics/buttons/2sanrio2.gif"><img src="pics/buttons/css.gif"><img src="pics/buttons/firefoxnow.gif">
+                            </div>
+                            <div class="marquee-content" aria-hidden="true">
+                                <img src="pics/buttons/1aol.gif"><img src="pics/buttons/1facebook2.gif"><img src="pics/buttons/1html2.gif"><img src="pics/buttons/1neo11.gif"><img src="pics/buttons/2sanrio2.gif"><img src="pics/buttons/css.gif"><img src="pics/buttons/firefoxnow.gif">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="div4">
+                    <div id="gif-container1"><img class="about-gif" src="pics/princessheart.gif"></div>
+                    <div id="gif-container2"><img class="about-gif" src="pics/james.gif"></div>
+                    <h3 class="table-title" id="webrings-title">webrings/cliques</h3>
+                    <div id="webrings-container">
+                        <div id="WiiRing" style="width: 170px;">
+                            <script src="https://jeith.neocities.org/assets/webring/wii-ring.js"></script>
+                            <wii-ring site="https://hexgirlfriend.neocities.org"></wii-ring>
+                        </div>
+                        <center id="gummy">
+                            <a href="https://gummyring.neocities.org"><img src="http://gummyring.neocities.org/gummyring-apple.png"></a><br>
+                            <a href="https://gummyring.neocities.org/?action=previous"><img src="http://gummyring.neocities.org/back.png"></a>
+                            <a href="https://gummyring.neocities.org"><img src="http://gummyring.neocities.org/gummyring.png"></a>
+                            <a href="https://gummyring.neocities.org/?action=next"><img src="http://gummyring.neocities.org/next.png"></a>
+                        </center>
+                        <div id="barbie">
+                            <a href="https://fan.sanguineroyal.com/cli/barbieland/" >Barbieland</a> <img src="https://iili.io/HD7xIff.png" style="height: 16px; width:16px;"> This Barbie is studying computer science!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="blog-page" class="page-container">
+        <div class="back-button">
+            <img class="circle-button" src="pics/circlebutton.png">
+            <h3 class="back-text">back</h3>
+        </div>
+        <div id="blog-background">
+            <div id="blog-button-wrapper">
+                <h2 class="blog-buttons">Busy Week</h2>
+                <h2 class="blog-buttons">Winter Break</h2>
+                <h2 class="blog-buttons">Spring</h2>
+            </div>
+
+            <div id="blog-entries-container">
+                <div class="blog-entry">
+                    <div class="blog-entry-text">
+                        <p>It's been a busy week. I spent more time working on this site than studying for midterms. Somewhat of a mistake, but it's okay. I'll do better on my finals than I did on midterms. I'm still in range to get an A or B in all my classes. Working on this site has been so much fun, but frustrating and challenging as well. JavaScript is somewhat hard to get used to. I've been playing a ton of Balatro as of late, though I feel bad because I've been neglecting my Animal Crossing island. Over the weekend I'm hoping to get some work done and maybe go to the movies. I want to see Shelby Oaks!</p>
+                    </div>
+                </div>
+                <div class="blog-entry">
+                    <div class="blog-entry-text">
+                        <p>First, I want to say I saw Shelby Oaks and it sucked! Anyways, I finished the semester. I got a B in Physics for Engineers. I'M DONE!!! That class stressed me out so much - I'm so glad it's over. It's winter break now. I decided not to take any classes this winter, because I was super burnt out (thanks physics). I've been working, self-studying stuff I've forgotten from previous semesters (C++ and data structures), and playing video games... duh. I've gotten back into Genshin Impact. Today I got Columbina, which made me super happy. I want to start working on my site again now that I have some extra time.</p>
+                    </div>
+                </div>
+                <div class="blog-entry">
+                    <div class="blog-entry-text">
+                        <p>The spring semester has begun! I'm enjoying it so far. I'm taking Discrete Structures, Intro to Computer Architecture, Advanced C++, and some other gen eds I need to complete. Guess what... I was accepted to CSULB! This upcoming fall I will finally be a university student, so that is exciting.
+                        Lately, I have been playing the Animal Crossing hotel update. I purchased the Switch 2 edition, which has updated graphics and it looks super great. I've been having fun with the decorating my island's hotel and picking out outfits for the tourists to wear. I'm playing this while patiently waiting for Tomodachi Life: Living the Dream to come out. The announcement of the new Tomodachi Life is what solidified my purchase of the Switch 2. I played so much Tomodachi Life on the the 3DS, and I am sooooo excited for the new one. I am going to make a mii of Jerma and Miku and force them to get married.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="gallery-page" class="page-container">
+        <div class="back-button">
+            <img class="circle-button" src="pics/circlebutton.png">
+            <h3 class="back-text">back</h3>
+        </div>
+        <div id="gallery-wrapper">
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Feb%2026%202021,%202%2052%2037%20PM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">Busch Gardens</p>
+                    <p class="date">February 26, 2021</p>
+                </div>
+            </div>
+                <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Feb%2002%202022,%205%2049%2014%20PM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">Long Beach</p>
+                    <p class="date">February 2, 2022</p>
+                </div>
+            </div>
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Jan%2030%202023,%204%2031%2007%20PM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">Zooom</p>
+                    <p class="date">January 30, 2023</p>
+                </div>
+            </div>
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Feb%2007%202023,%205%2003%2004%20PM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">Joshua Tree</p>
+                    <p class="date">February 7, 2023</p>
+                </div>
+            </div>
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Feb%2019%202023,%203%2054%2021%20PM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">Natural History Museum</p>
+                    <p class="date">February 7, 2023</p>
+                </div>
+            </div>
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Jul%2011%202023,%204%2000%2032%20PM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">Love More ♡</p>
+                    <p class="date">July 11, 2023</p>
+                </div>
+            </div>
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Nov%2016%202023,%201%2031%2021%20AM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">:)</p>
+                    <p class="date">November 16, 2023</p>
+                </div>
+            </div>
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Apr%2013%202025,%202%2021%2050%20PM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">Minmoooo!</p>
+                    <p class="date">July 13, 2025</p>
+                </div>
+            </div>
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Jun%2014%202025,%2011%2024%2054%20AM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">No Kings</p>
+                    <p class="date">June 14, 2025</p>
+                </div>
+            </div>
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Jun%2016%202025,%205%2038%2040%20PM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">El Dorado Park</p>
+                    <p class="date">June 16, 2025</p>
+                </div>
+            </div>
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Jun%2023%202025,%2011%2056%2053%20AM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">Sequoia</p>
+                    <p class="date">June 23, 2025</p>
+                </div>
+            </div>
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Sep%2026%202025,%209%2016%2039%20PM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">Alex G</p>
+                    <p class="date">September 26, 2025</p>
+                </div>
+            </div>
+            <div class="gallery-img-container">
+                <img class="gallery-img"  src="pics/gallery/Photo%20Dec%2026%202025,%2012%2045%2033%20PM.jpg">
+                <div class="gallery-label">
+                    <p class="gallery-title">Foggy Morning</p>
+                    <p class="date">December 26, 2025</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
